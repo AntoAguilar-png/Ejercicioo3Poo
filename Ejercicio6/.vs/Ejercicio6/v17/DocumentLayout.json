@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anto\\source\\repos\\Ejercicio6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{086575D8-326F-4A06-92E9-123B1B31A323}|Ejercicio6\\Ejercicio6.csproj|c:\\users\\anto\\source\\repos\\ejercicio6\\ejercicio6\\calculadorapasos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{086575D8-326F-4A06-92E9-123B1B31A323}|Ejercicio6\\Ejercicio6.csproj|solutionrelative:ejercicio6\\calculadorapasos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{086575D8-326F-4A06-92E9-123B1B31A323}|Ejercicio6\\Ejercicio6.csproj|c:\\users\\anto\\source\\repos\\ejercicio6\\ejercicio6\\mostrarpaso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{086575D8-326F-4A06-92E9-123B1B31A323}|Ejercicio6\\Ejercicio6.csproj|solutionrelative:ejercicio6\\mostrarpaso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{086575D8-326F-4A06-92E9-123B1B31A323}|Ejercicio6\\Ejercicio6.csproj|c:\\users\\anto\\source\\repos\\ejercicio6\\ejercicio6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{086575D8-326F-4A06-92E9-123B1B31A323}|Ejercicio6\\Ejercicio6.csproj|solutionrelative:ejercicio6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalculadoraPasos.cs",
+              "DocumentMoniker": "C:\\Users\\Anto\\source\\repos\\Ejercicio6\\Ejercicio6\\CalculadoraPasos.cs",
+              "RelativeDocumentMoniker": "Ejercicio6\\CalculadoraPasos.cs",
+              "ToolTip": "C:\\Users\\Anto\\source\\repos\\Ejercicio6\\Ejercicio6\\CalculadoraPasos.cs",
+              "RelativeToolTip": "Ejercicio6\\CalculadoraPasos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:18:30.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MostrarPaso.cs",
+              "DocumentMoniker": "C:\\Users\\Anto\\source\\repos\\Ejercicio6\\Ejercicio6\\MostrarPaso.cs",
+              "RelativeDocumentMoniker": "Ejercicio6\\MostrarPaso.cs",
+              "ToolTip": "C:\\Users\\Anto\\source\\repos\\Ejercicio6\\Ejercicio6\\MostrarPaso.cs",
+              "RelativeToolTip": "Ejercicio6\\MostrarPaso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:18:36.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anto\\source\\repos\\Ejercicio6\\Ejercicio6\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio6\\Program.cs",
+              "ToolTip": "C:\\Users\\Anto\\source\\repos\\Ejercicio6\\Ejercicio6\\Program.cs",
+              "RelativeToolTip": "Ejercicio6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:18:15.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

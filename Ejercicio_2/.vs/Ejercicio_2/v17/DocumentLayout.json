@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB92B38-4485-4473-8B45-74747EFCF31E}|Ejercicio_2\\Ejercicio_2.csproj|c:\\users\\anto\\source\\repos\\ejercicio3poo\\ejercicio_2\\ejercicio_2\\mostrarreloj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB92B38-4485-4473-8B45-74747EFCF31E}|Ejercicio_2\\Ejercicio_2.csproj|solutionrelative:ejercicio_2\\mostrarreloj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB92B38-4485-4473-8B45-74747EFCF31E}|Ejercicio_2\\Ejercicio_2.csproj|C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\ejercicio_2\\relojdigital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB92B38-4485-4473-8B45-74747EFCF31E}|Ejercicio_2\\Ejercicio_2.csproj|solutionrelative:ejercicio_2\\relojdigital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB92B38-4485-4473-8B45-74747EFCF31E}|Ejercicio_2\\Ejercicio_2.csproj|C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\ejercicio_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB92B38-4485-4473-8B45-74747EFCF31E}|Ejercicio_2\\Ejercicio_2.csproj|solutionrelative:ejercicio_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RelojDigital.cs",
+              "DocumentMoniker": "C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\Ejercicio_2\\RelojDigital.cs",
+              "RelativeDocumentMoniker": "Ejercicio_2\\RelojDigital.cs",
+              "ToolTip": "C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\Ejercicio_2\\RelojDigital.cs",
+              "RelativeToolTip": "Ejercicio_2\\RelojDigital.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAwE4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T15:01:51.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MostrarReloj.cs",
+              "DocumentMoniker": "C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\Ejercicio_2\\MostrarReloj.cs",
+              "RelativeDocumentMoniker": "Ejercicio_2\\MostrarReloj.cs",
+              "ToolTip": "C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\Ejercicio_2\\MostrarReloj.cs",
+              "RelativeToolTip": "Ejercicio_2\\MostrarReloj.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T15:02:19.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\Ejercicio_2\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio_2\\Program.cs",
+              "ToolTip": "C:\\Users\\Anto\\source\\repos\\Ejercicio3poo\\Ejercicio_2\\Ejercicio_2\\Program.cs",
+              "RelativeToolTip": "Ejercicio_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T14:59:59.61Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
